@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+
+
+
+
+
+/* Basic styles for the React component */
+.ariki-body-outer-wrapper {
+  position: relative;
+}
+
+.ariki-mobile-header-wrap {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .ariki-mobile-header-wrap {
+    display: block;
+  }
+}
+
+.ariki-mm-menu-wrap {
+  display: none;
+}
+
+.ariki-mm-menu-wrap.active {
+  display: block;
+}
+
+#arki-side-content-menu {
+  position: fixed;
+  top: 0;
+  right: -300px;
+  width: 300px;
+  height: 100%;
+  background: #fff;
+  transition: right 0.3s ease;
+  z-index: 1000;
+}
+
+#arki-side-content-menu.active {
+  right: 0;
+}
+
+.ariki-side-content-menu-close {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  cursor: pointer;
+  font-size: 24px;
+}
+
+/* Add more styles as needed based on your original CSS files */
